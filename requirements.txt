@@ -1,0 +1,6 @@
+gradio
+nltk
+pandas
+matplotlib
+plotly
+wordcloud
